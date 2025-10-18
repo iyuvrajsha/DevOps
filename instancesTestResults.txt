@@ -1,0 +1,8 @@
+Getting all Instance IDs
+Instance ID: "i-02b7923c23ce9cfd5"
+{
+    "Functions": []
+}
+{
+    "Users": []
+}

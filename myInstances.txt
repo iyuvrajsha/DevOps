@@ -1,0 +1,157 @@
+{
+    "Reservations": [
+        {
+            "ReservationId": "r-0639034c6ff861fc3",
+            "OwnerId": "279289564615",
+            "Groups": [],
+            "Instances": [
+                {
+                    "Architecture": "x86_64",
+                    "BlockDeviceMappings": [
+                        {
+                            "DeviceName": "/dev/sda1",
+                            "Ebs": {
+                                "AttachTime": "2025-09-16T03:07:53+00:00",
+                                "DeleteOnTermination": true,
+                                "Status": "attached",
+                                "VolumeId": "vol-09b51479e08bb294b"
+                            }
+                        }
+                    ],
+                    "ClientToken": "70150f92-5450-44c8-94d7-4d95b05dab71",
+                    "EbsOptimized": true,
+                    "EnaSupport": true,
+                    "Hypervisor": "xen",
+                    "NetworkInterfaces": [
+                        {
+                            "Association": {
+                                "IpOwnerId": "amazon",
+                                "PublicDnsName": "ec2-3-95-241-237.compute-1.amazonaws.com",
+                                "PublicIp": "3.95.241.237"
+                            },
+                            "Attachment": {
+                                "AttachTime": "2025-09-16T03:07:52+00:00",
+                                "AttachmentId": "eni-attach-00976c32f13722adf",
+                                "DeleteOnTermination": true,
+                                "DeviceIndex": 0,
+                                "Status": "attached",
+                                "NetworkCardIndex": 0
+                            },
+                            "Description": "",
+                            "Groups": [
+                                {
+                                    "GroupId": "sg-0df65d7ead5a12400",
+                                    "GroupName": "launch-wizard-1"
+                                }
+                            ],
+                            "Ipv6Addresses": [],
+                            "MacAddress": "0a:ff:c0:a6:ac:e9",
+                            "NetworkInterfaceId": "eni-02a54b08477a8b71c",
+                            "OwnerId": "279289564615",
+                            "PrivateDnsName": "ip-172-31-27-247.ec2.internal",
+                            "PrivateIpAddress": "172.31.27.247",
+                            "PrivateIpAddresses": [
+                                {
+                                    "Association": {
+                                        "IpOwnerId": "amazon",
+                                        "PublicDnsName": "ec2-3-95-241-237.compute-1.amazonaws.com",
+                                        "PublicIp": "3.95.241.237"
+                                    },
+                                    "Primary": true,
+                                    "PrivateDnsName": "ip-172-31-27-247.ec2.internal",
+                                    "PrivateIpAddress": "172.31.27.247"
+                                }
+                            ],
+                            "SourceDestCheck": true,
+                            "Status": "in-use",
+                            "SubnetId": "subnet-004919e9bdceb9a4a",
+                            "VpcId": "vpc-0e0558dfba7bd6483",
+                            "InterfaceType": "interface",
+                            "Operator": {
+                                "Managed": false
+                            }
+                        }
+                    ],
+                    "RootDeviceName": "/dev/sda1",
+                    "RootDeviceType": "ebs",
+                    "SecurityGroups": [
+                        {
+                            "GroupId": "sg-0df65d7ead5a12400",
+                            "GroupName": "launch-wizard-1"
+                        }
+                    ],
+                    "SourceDestCheck": true,
+                    "VirtualizationType": "hvm",
+                    "CpuOptions": {
+                        "CoreCount": 1,
+                        "ThreadsPerCore": 2
+                    },
+                    "CapacityReservationSpecification": {
+                        "CapacityReservationPreference": "open"
+                    },
+                    "HibernationOptions": {
+                        "Configured": false
+                    },
+                    "MetadataOptions": {
+                        "State": "applied",
+                        "HttpTokens": "required",
+                        "HttpPutResponseHopLimit": 2,
+                        "HttpEndpoint": "enabled",
+                        "HttpProtocolIpv6": "disabled",
+                        "InstanceMetadataTags": "disabled"
+                    },
+                    "EnclaveOptions": {
+                        "Enabled": false
+                    },
+                    "BootMode": "uefi-preferred",
+                    "PlatformDetails": "Linux/UNIX",
+                    "UsageOperation": "RunInstances",
+                    "UsageOperationUpdateTime": "2025-09-16T03:07:52+00:00",
+                    "PrivateDnsNameOptions": {
+                        "HostnameType": "ip-name",
+                        "EnableResourceNameDnsARecord": true,
+                        "EnableResourceNameDnsAAAARecord": false
+                    },
+                    "MaintenanceOptions": {
+                        "AutoRecovery": "default",
+                        "RebootMigration": "default"
+                    },
+                    "CurrentInstanceBootMode": "uefi",
+                    "NetworkPerformanceOptions": {
+                        "BandwidthWeighting": "default"
+                    },
+                    "Operator": {
+                        "Managed": false
+                    },
+                    "InstanceId": "i-02b7923c23ce9cfd5",
+                    "ImageId": "ami-0360c520857e3138f",
+                    "State": {
+                        "Code": 16,
+                        "Name": "running"
+                    },
+                    "PrivateDnsName": "ip-172-31-27-247.ec2.internal",
+                    "PublicDnsName": "ec2-3-95-241-237.compute-1.amazonaws.com",
+                    "StateTransitionReason": "",
+                    "KeyName": "yuvraj-test",
+                    "AmiLaunchIndex": 0,
+                    "ProductCodes": [],
+                    "InstanceType": "t3.micro",
+                    "LaunchTime": "2025-09-19T02:02:02+00:00",
+                    "Placement": {
+                        "AvailabilityZoneId": "use1-az4",
+                        "GroupName": "",
+                        "Tenancy": "default",
+                        "AvailabilityZone": "us-east-1d"
+                    },
+                    "Monitoring": {
+                        "State": "disabled"
+                    },
+                    "SubnetId": "subnet-004919e9bdceb9a4a",
+                    "VpcId": "vpc-0e0558dfba7bd6483",
+                    "PrivateIpAddress": "172.31.27.247",
+                    "PublicIpAddress": "3.95.241.237"
+                }
+            ]
+        }
+    ]
+}
