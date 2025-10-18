@@ -7,3 +7,7 @@
 #
 #Multiplication Functionality via rebaseExample
 #Division Functionality
+#
+#Substraction functionality via mergeExample
+#
+#
