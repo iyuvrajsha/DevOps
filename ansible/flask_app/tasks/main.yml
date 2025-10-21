@@ -1,0 +1,59 @@
+---
+# tasks file for flask_app
+- name: Install python
+  apt:
+    name: 
+      - python3
+      - python3-pip
+    state: present
+
+- name: Install python virtual environment
+  become: yes
+  apt:
+    name:
+      - python3-venv
+    state: present
+
+- name: Create app.py
+  become: yes
+  template:
+    src: app.py.j2
+    dest: /home/ubuntu/app.py
+    mode: '0644'
+
+- name: Create a virtual environment
+  shell: cd /home/ubuntu && python3 -m venv venv
+
+- name: Install flask module
+  pip:
+    name: flask
+    virtualenv: /home/ubuntu/venv
+
+- name: Create a service
+  become: yes 
+  copy: 
+    dest: /etc/systemd/system/my_app.service
+    mode: '0644'
+    content: |
+      [Unit]
+      Description=My Flask App Service
+      After=network.target
+
+      [Service]
+      User=ubuntu
+      WorkingDirectory=/home/ubuntu/
+      ExecStart=/home/ubuntu/venv/bin/python /home/ubuntu/app.py
+      Restart=always
+      Environment="PATH=/home/ubuntu/venv/bin"
+
+      [Install]
+      WantedBy=multi-user.target
+
+- name: Reload daemon
+  systemd:
+    daemon_reload: yes
+
+- name: Run the service
+  systemd:
+    name: my_app
+    state: started

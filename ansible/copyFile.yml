@@ -1,0 +1,9 @@
+---
+
+- name: Copy a file to target server
+  hosts: all
+  tasks:
+    - name: Copy the file
+      copy:
+        src: ~/my_learning_files/index.html
+        dest: ~/ 

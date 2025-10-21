@@ -1,0 +1,7 @@
+---
+
+- name: Playbook to deploy a python app to target server/s 
+  hosts: all
+  become: yes
+  roles: 
+    - flask_app
